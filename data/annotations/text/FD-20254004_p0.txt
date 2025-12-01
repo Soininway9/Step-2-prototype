@@ -1,0 +1,151 @@
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+(15)
+
+16
+
+2x Ø12
+
+)
+0
+0
+1
+(
+
+0
+8
+
+0
+2
+
+)
+0
+1
+(
+
+Ra 6.3
+
+31
+
+4
+Item
+
+Componenta-Bracket
+  Project
+ DRAWN
+
+Juhani Louko 20.9.2025
+
+Units
+
+mm
+
+kg
+
+APPR.
+
+ISO 2768-m
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+1:1
+
+A3
+
+MASS
+
+0.5 kg
+
+1/1
+
+Product ID
+
+Bracket_Koneistus kiinnitin
+
+(               )
+
+Ra 6.3
+
+Terävät särmät viistetään   
+
+10x35x100
+
+Dimensions
+
+Number
+
+12
+
+QTY
+
+Standard
+
+Basic Material
+
+S355
+
+ Product Name
+
+Hydraulisylinterin siivet
+
+3D Fixture Design
+050-5302300
+3dfixturedesign@gmail.com
+
+  DRAWING ID
+
+FD-20254004
+7
+
+8
+
+Rev.
+
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+

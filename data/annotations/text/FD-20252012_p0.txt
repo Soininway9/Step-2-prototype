@@ -1,0 +1,159 @@
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+(Ø20)
+
+ M12x1.75 6H x 20/26
+
+54
+
+34
+
+20
+
+19
+
+16.6
+
+R0.8
+
+.
+
+3
+3
+1
+
+0.5x45°
+
+ M16x2 6g
+
+1x4
+5°
+
+°
+0
+3
+
+0.5x45°
+
+12
+Item
+
+Componenta-Agco
+  Project
+ DRAWN
+
+Juhani Louko 24.8.2025
+
+Units
+
+mm
+
+kg
+
+APPR.
+
+ISO 2768-m
+
+ Product Name
+
+Työntötanko Ø20/34 v8
+
+Ra 6.3
+
+(               )
+
+Terävät särmät viistetään   
+
+Ø20x56
+
+Dimensions
+
+Number
+
+4
+
+QTY
+
+Standard
+
+Basic Material
+
+S355
+
+3D Fixture Design
+050-5302300
+3dfixturedesign@gmail.com
+
+  DRAWING ID
+
+FD-20252012
+7
+
+8
+
+Rev.
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+1:1
+
+A3
+
+MASS
+
+0.1 kg
+
+1/1
+
+Product ID
+
+ACX381188B_Koneistus_kiinnitin_
+
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+

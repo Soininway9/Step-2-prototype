@@ -1,0 +1,137 @@
+)
+6
+5
+6
+(
+
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+(510)
+
+ 0
+-1
+
+55
+
+Ra6.3
+
+1
+Item
+
+Componenta-Bracket
+  Project
+ DRAWN
+
+Juhani Louko 28.9.2025
+
+Units
+
+mm
+
+kg
+
+APPR.
+
+ISO 2768-m
+
+ Product Name
+
+Pohja-500/500/50_Esikoneistus
+
+(               )
+
+Ra6.3
+
+FD-20254001L
+
+Dimensions
+
+Number
+
+1
+
+QTY
+
+Standard
+
+Basic Material
+
+S355
+
+3D Fixture Design
+050-5302300
+3dfixturedesign@gmail.com
+
+  DRAWING ID
+
+FD-20254001E
+7
+
+8
+
+Rev.
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+1:5
+
+A3
+
+MASS
+
+143.7 kg
+
+1/1
+
+Product ID
+
+Bracket_Koneistus kiinnitin
+
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+

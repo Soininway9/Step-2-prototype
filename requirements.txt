@@ -1,0 +1,19 @@
+# Core
+numpy
+pandas
+pyyaml
+tqdm
+# PDF & OCR (choose what you use)
+pymupdf
+pytesseract
+pdfminer.six
+Pillow
+# Embeddings
+sentence-transformers
+torch
+# CLIP (choose one path)
+open-clip-torch
+# Index
+faiss-cpu
+# Dev
+matplotlib

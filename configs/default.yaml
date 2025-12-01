@@ -1,0 +1,34 @@
+paths:
+  raw_pdfs: data/raw_pdfs
+  images: data/images
+  texts: data/annotations/text
+  splits: data/splits
+  embeddings_dir: embeddings
+  faiss_index: faiss_index/index.ivf
+  runs_dir: runs
+
+embed:
+  clip_model: "ViT-L-14"
+  clip_pretrained: "openai"
+  image_size: 1024
+  dpi: 350
+  text_model: "sentence-transformers/all-MiniLM-L6-v2"
+
+fusion:
+  alpha_img: 0.7
+  beta_txt: 0.25
+  gamma_layout: 0.05
+
+faiss:
+  nlist: 256
+  use_hnsw_quantizer: true
+
+search:
+  topk: 10
+  threshold_same: 0.72
+
+query:
+  pad_to_index_dim: true
+  ocr_on_pdfs: false
+  device: "cpu"
+

@@ -1,0 +1,147 @@
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+Ø65
+
+7
+1
+Ø
+
+10
+
+7
+1
+
+°
+0
+3
+x
+1
+
+1
+x
+3
+0
+°
+
+14
+Item
+
+Componenta-Agco
+  Project
+ DRAWN
+
+Juhani Louko 25.8.2025
+
+Units
+
+mm
+
+kg
+
+APPR.
+
+ISO 2768-m
+
+ Product Name
+
+C-Aluslevy v3
+
+Ra 6.3
+
+(               )
+
+Terävät särmät viistetään   
+
+Ø65x12
+
+Dimensions
+
+Number
+
+2
+
+QTY
+
+Standard
+
+Basic Material
+
+Weldox
+
+3D Fixture Design
+050-5302300
+3dfixturedesign@gmail.com
+
+  DRAWING ID
+
+FD-20252014
+7
+
+8
+
+Rev.
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+1:1
+
+A3
+
+MASS
+
+0.2 kg
+
+1/1
+
+Product ID
+
+ACX381188B_Koneistus_kiinnitin_
+
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+

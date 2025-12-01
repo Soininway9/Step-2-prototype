@@ -1,0 +1,155 @@
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+(Ø20)
+
+ M12x1.75 6H x 15/21
+
+42
+
+21
+
+19.71
+
+17.32
+
+.
+
+3
+3
+1
+
+ M16x2 6g
+
+1x4
+5°
+
+0.5x45°
+
+0.5x45°
+
+30°
+
+R0.8
+
+13
+Item
+
+Componenta-Agco
+  Project
+ DRAWN
+
+Juhani Louko 25.8.2025
+
+Units
+
+mm
+
+kg
+
+APPR.
+
+ISO 2768-m
+
+ Product Name
+
+Painojalka Ø20/22 v2
+
+Ra 6.3
+
+(               )
+
+Terävät särmät viistetään   
+
+Ø20x44
+
+Dimensions
+
+Number
+
+4
+
+QTY
+
+Standard
+
+Basic Material
+
+S355
+
+3D Fixture Design
+050-5302300
+3dfixturedesign@gmail.com
+
+  DRAWING ID
+
+FD-20252013
+7
+
+8
+
+Rev.
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+1:1
+
+A3
+
+MASS
+
+0.1 kg
+
+1/1
+
+Product ID
+
+ACX381188B_Koneistus_kiinnitin_
+
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
